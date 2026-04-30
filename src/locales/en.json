@@ -1,0 +1,71 @@
+{
+  "app": {
+    "title": "AI OS Assistant",
+    "subtitle": "Your intelligent desktop companion"
+  },
+  "nav": {
+    "chat": "Chat",
+    "voice": "Voice",
+    "system": "System"
+  },
+  "chat": {
+    "title": "AI Chat",
+    "description": "Ask anything, get instant answers",
+    "welcome": "Welcome to AI Assistant",
+    "welcomeDesc": "I can help you with a wide range of tasks. Try asking about system information, setting reminders, opening apps, or any general questions you have.",
+    "placeholder": "Type your message here...",
+    "send": "Send",
+    "clear": "Clear Chat",
+    "hint": "Press Enter to send • Shift+Enter for new line"
+  },
+  "voice": {
+    "title": "Voice I/O",
+    "description": "Speak or listen to the assistant",
+    "voiceToText": "Voice to Text",
+    "textToVoice": "Text to Voice",
+    "clickToSpeak": "Click to start speaking",
+    "clickToSpeakDesc": "Your voice will be converted to text",
+    "listening": "Listening...",
+    "listeningDesc": "Speak now, click to stop",
+    "transcript": "Transcribed Text",
+    "copy": "Copy",
+    "enterText": "Enter text to speak",
+    "textPlaceholder": "Type or paste text here to convert to speech...",
+    "speak": "Speak",
+    "stop": "Stop",
+    "clear": "Clear",
+    "ttsNotSupported": "Text-to-Speech is not supported in your browser",
+    "autoDetect": "Auto-detect",
+    "autoDetected": "Language Detected"
+  },
+  "system": {
+    "apps": "Quick Apps",
+    "reminders": "Reminders",
+    "addReminder": "Add a new reminder...",
+    "add": "Add",
+    "noReminders": "No reminders yet. Add one above!"
+  },
+  "settings": {
+    "title": "Settings",
+    "aiProvider": "AI Provider",
+    "apiKey": "API Key",
+    "apiKeyHint": "Your API key is stored securely on your device",
+    "providerHint": "Select an AI provider and enter your API key to get started. The API key is required to enable AI chat functionality.",
+    "theme": "Theme",
+    "voiceSettings": "Voice Settings",
+    "enableVoice": "Enable Voice Input",
+    "enableVoiceDesc": "Allow voice commands and speech recognition",
+    "generalSettings": "General Settings",
+    "autoLaunch": "Start with Windows",
+    "autoLaunchDesc": "Launch AI Assistant when Windows starts",
+    "minimizeToTray": "Minimize to System Tray",
+    "minimizeToTrayDesc": "Keep running in the background when closed",
+    "aboutDesc": "AI OS Assistant is a multi-language desktop application that helps you interact with your computer using voice and text. Built with Electron, React, and modern web technologies.",
+    "save": "Save Settings"
+  },
+  "status": {
+    "ready": "Ready",
+    "connected": "Connected",
+    "voice": "Voice Mode"
+  }
+}
